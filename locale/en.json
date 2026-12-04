@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Skills browser",
+    "description": "A Skills entry in the sidebar that lists every installed skill with its description, source, and file path."
+  }
+}

@@ -1,0 +1,8 @@
+# B-dsh Skills Browser — one row, two halves.
+#
+# The host half serves /skills-browser/* from the Web server that already runs
+# the GUI; the browser half adds the Skills entry to the sidebar and the panel
+# it opens. Nothing else needs configuring.
+- insert:
+    - id: b-dsh-skills-browser
+      name: '@ml-hub476/b-dsh-skills-browser'

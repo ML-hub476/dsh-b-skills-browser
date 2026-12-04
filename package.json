@@ -1,0 +1,51 @@
+{
+  "name": "@ml-hub476/b-dsh-skills-browser",
+  "version": "0.1.0",
+  "private": false,
+  "description": "B-dsh Skills Browser — a Skills entry in the DeepSeek Harness sidebar that lists every installed skill with its description, source, and file path.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/en.json",
+    "locale/zh.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "skills",
+    "inventory",
+    "browser"
+  ],
+  "license": "MIT",
+  "author": "Bing Dai",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ML-hub476/dsh-b-skills-browser.git"
+  },
+  "homepage": "https://github.com/ML-hub476/dsh-b-skills-browser",
+  "bugs": {
+    "url": "https://github.com/ML-hub476/dsh-b-skills-browser/issues"
+  }
+}
